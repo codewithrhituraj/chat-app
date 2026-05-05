@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Snappy - Chat Application 
 Snappy is chat application build with the power of MERN Stack. You can find the tutorial [here](https://www.youtube.com/watch?v=otaQKODEUFs)
 
@@ -66,3 +67,6 @@ after the build is complete run the containers using the following command
 docker compose up
 ```
 now open localhost:3000 in your browser.
+=======
+# chat-app
+>>>>>>> dc222e0a65f7bf228312846364f07745805f2018
